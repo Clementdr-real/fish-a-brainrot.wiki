@@ -1,16 +1,16 @@
 
-''' LE KEBAB '''
+*''' LE KEBAB '''
 
 <img width="214" height="148" alt="image" src="https://github.com/user-attachments/assets/bb3e6c36-5625-47a0-9a9a-01b386bb61b0" />
 
 
-*Définition
+*[[Définition]]
 
-Le [https://fr.wikipedia.org/wiki/Kebab kebab] est un ensemble de plats originaires du Moyen-Orient, notamment de '''Turquie''', à base de viande cuite de différentes manières. Le mot kebab vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
+Le [https://fr.wikipedia.org/wiki/Kebab kebab] est un ensemble de plats originaires du Moyen-Orient, notamment de [https://fr.wikipedia.org/wiki/Turquie Turquie], à base de viande cuite de différentes manières. Le mot kebab vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
 
-En France, le terme « kebab » désigne souvent un sandwich garni de viande cuite à la broche, de crudités et de sauce, servi dans du pain ou une galette.
+En '''France''', le terme « ''kebab''» désigne souvent un sandwich garni de viande cuite à la broche, de crudités et de sauce, servi dans du pain ou une galette.
 
-''Histoire''
+'''Histoire'''
 
 Les kebabs ont une longue histoire dans les traditions culinaires du Moyen-Orient et de l'Anatolie. En Turquie, différentes formes de kebab se sont développées au fil des siècles.
 
@@ -18,15 +18,15 @@ Le döner kebab, dont la viande cuit sur une broche verticale tournante, s'est p
 
 ''Les différents types de kebabs''
 
-'''1.Le döner kebab'''
+**Le döner kebab
 
 De fines tranches de viande sont découpées sur une broche verticale. Elles sont généralement servies dans du pain avec des légumes et des sauces.
 
-'''2.Le shish kebab'''
+**Le shish kebab
 
 Des morceaux de viande sont placés sur des brochettes puis grillés, souvent avec des légumes.
 
-'''3. L'İskender kebab'''
+**L'İskender kebab
 
 Une spécialité turque composée de viande de döner servie sur des morceaux de pain, avec une sauce tomate, du beurre et du yaourt.
 
@@ -41,7 +41,7 @@ Ingrédients principaux
 Les ingrédients varient selon les recettes, mais on retrouve souvent :
 
 {|class="wikitable" 
-|+ingredients
+|+[[ingredients]]
 !Viandes!! Pain!! Crudités !!Sauces
 |-
 
@@ -52,8 +52,10 @@ Les ingrédients varient selon les recettes, mais on retrouve souvent :
 |-
 
 |boeuf|| galette|| oignon ||sauce algérienne
+
+|style="text-align: right;" |<img width="183" height="148" alt="image" src="https://github.com/user-attachments/assets/4690f974-2b69-4fd4-a60a-38a872a5704d" />
 |}
 
-<img width="183" height="148" alt="image" src="https://github.com/user-attachments/assets/4690f974-2b69-4fd4-a60a-38a872a5704d" />
+
 
 ''Accompagnements : frites, riz ou légumes grillés.''
