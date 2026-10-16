@@ -1,54 +1,73 @@
-# Le kebab
+# Les tacos
 
-![Le kebab](https://github.com/user-attachments/assets/bb3e6c36-5625-47a0-9a9a-01b386bb61b0)
+![Tacos français](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tacos_de_poulet.jpg/320px-Tacos_de_poulet.jpg)
+
+## Sommaire
+
+- [Définition](#définition)
+- [Histoire](#histoire)
+- [Les différents types de tacos](#les-différents-types-de-tacos)
+- [Le tacos en France](#le-tacos-en-france)
+- [Ingrédients principaux](#ingrédients-principaux)
+- [Sources](#sources)
 
 ## Définition
 
-Le [kebab](https://fr.wikipedia.org/wiki/Kebab) est un ensemble de plats originaires du Moyen-Orient, notamment de[Turquie](https://fr.wikipedia.org/wiki/Turquie), à base de viande cuite de différentes manières. Le mot *kebab* vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
+Le [taco](https://fr.wikipedia.org/wiki/Taco) est un plat originaire du Mexique, composé généralement d'une tortilla de maïs ou de blé garnie de différents ingrédients, comme de la viande, des légumes, du fromage et des sauces.
 
-En **France**, le terme « *kebab* » désigne souvent un sandwich garni de viande cuite à la broche, de crudités et de sauce, servi dans du pain ou une galette.
+En **France**, le terme « tacos » désigne souvent un sandwich préparé avec une tortilla de blé pliée et grillée, garnie de viande, de frites, de fromage et de sauce fromagère. Cette préparation est différente du taco traditionnel mexicain.
 
 ## Histoire
 
-Les kebabs ont une longue histoire dans les traditions culinaires du Moyen-Orient et de l'Anatolie. En Turquie, différentes formes de kebab se sont développées au fil des siècles.
+Le taco traditionnel est issu des traditions culinaires mexicaines, dans lesquelles les tortillas servent depuis longtemps à accompagner ou envelopper différents aliments.
 
-Le döner kebab, dont la viande cuit sur une broche verticale tournante, s'est popularisé au XXe siècle. Il s'est ensuite diffusé en Europe, notamment grâce aux migrations turques vers l'Allemagne et d'autres pays européens.
+Le taco s'est ensuite diffusé dans de nombreux pays, où il a été adapté aux goûts locaux.
 
-## Les différents types de kebabs
+En France, le tacos à la française s'est développé dans les années 2000, notamment dans la région lyonnaise. Il est devenu populaire dans la restauration rapide.
 
-### Le döner kebab
+## Les différents types de tacos
 
-De fines tranches de viande sont découpées sur une broche verticale. Elles sont généralement servies dans du pain avec des légumes et des sauces.
+### Le taco mexicain
 
-### Le shish kebab
+Le taco mexicain est généralement constitué d'une petite tortilla garnie de viande, de poisson ou de légumes. Il est souvent accompagné d'oignons, de coriandre, de salsa et de citron vert.
 
-Des morceaux de viande sont placés sur des brochettes puis grillés, souvent avec des légumes.
+![Tacos mexicains](https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Al_Pastor_Tacos.jpg/320px-Al_Pastor_Tacos.jpg)
 
-### L'İskender kebab
+### Le tacos français
 
-Une spécialité turque composée de viande de döner servie sur des morceaux de pain, avec une sauce tomate, du beurre et du yaourt.
+Le tacos français est préparé avec une grande tortilla de blé garnie de viande, de frites, de fromage et de sauce. Il est plié puis chauffé sur un grill.
 
-## Le kebab en France
+![Tacos français](https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Tacos_de_poulet.jpg/320px-Tacos_de_poulet.jpg)
 
-*Le kebab est devenu un plat populaire en France, notamment dans la restauration rapide. On le trouve dans de nombreuses villes, où les restaurants proposent différentes viandes, garnitures et sauces.*
+### Le taco américain
 
-Il est souvent accompagné de frites et peut être servi dans du pain, une galette ou une assiette.
+Aux États-Unis, les tacos sont souvent préparés avec des tortillas garnies de bœuf haché, de salade, de tomates, de fromage râpé et de différentes sauces. Ils sont parfois servis dans des tortillas croustillantes.
+
+## Le tacos en France
+
+Le tacos à la française est devenu un plat populaire, notamment chez les jeunes et dans la restauration rapide.
+
+Il est proposé avec différentes viandes, comme le poulet, le kebab ou la viande hachée. Les clients peuvent généralement choisir leurs sauces et leurs garnitures.
+
+Contrairement au taco mexicain traditionnel, le tacos français contient souvent des frites à l'intérieur et une sauce fromagère.
 
 ## Ingrédients principaux
 
 Les ingrédients varient selon les recettes, mais on retrouve souvent :
 
-| Viandes | Pain | Crudités | Sauces |
+| Viandes | Galette | Garnitures | Sauces |
 |---|---|---|---|
-| Poulet | Pain rond | Salade | Sauce blanche |
-| Veau | Pita | Tomates | Harissa |
-| Bœuf | Galette | Oignon | Sauce algérienne |
+| Poulet | Tortilla de blé | Frites | Sauce fromagère |
+| Viande hachée | Grande tortilla | Salade | Sauce barbecue |
+| Kebab | Galette de blé | Fromage | Sauce algérienne |
+| Nuggets | Tortilla de blé | Oignons | Sauce blanche |
 
-![Illustration du kebab](https://github.com/user-attachments/assets/4690f974-2b69-4fd4-a60a-38a872a5704d)
+### Accompagnements
 
-*Accompagnements : frites, riz ou légumes grillés.*
+Les tacos peuvent être accompagnés de frites, de boissons ou de salades.
 
 ## Sources
 
-- [Wikipédia — Kebab](https://fr.wikipedia.org/wiki/Kebab)
-- [National Geographic — The Story Behind the Doner Kebab](https://www.nationalgeographic.com/travel/article/what-is-turkish-doner-kebab)
+- [Wikipédia — Taco](https://fr.wikipedia.org/wiki/Taco)
+- [Wikipédia — Cuisine mexicaine](https://fr.wikipedia.org/wiki/Cuisine_mexicaine)
+- [Larousse — Dictionnaire de cuisine](https://www.larousse.fr/encyclopedie)
