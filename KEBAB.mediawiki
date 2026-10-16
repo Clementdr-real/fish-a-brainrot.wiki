@@ -1,6 +1,7 @@
 
 ''' LE KEBAB '''
 
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/4dea7464-1ad7-43d7-aed4-ff40f44f7f63" />
 
 
 *Définition
@@ -40,22 +41,17 @@ Ingrédients principaux
 Les ingrédients varient selon les recettes, mais on retrouve souvent :
 
 {|class="wikitable" 
-|+Viande
-!poulet!! veau!! bœuf !!agneau
+|+ingredients
+!Viandes!! Pain!! Crudités !!Sauces
 |-
 
-{|class="wikitable" 
-|+Pain
-!pain rond!! pita!! galette 
+|poulet||pain rond|| salade ||sauce blanche
 |-
 
-{|class="wikitable" 
-|+Crudités
-!salade!! tomates!! oignons 
+|veau|| pite|| tomates ||harissa
+|-
 
-{|class="wikitable" 
-|+Sauces
-!sauce blanche!! harissa!! sauce algérienne !!autre
-
+|boeuf|| galette|| oignon ||sauce algérienne
+|}
 
 ''Accompagnements : frites, riz ou légumes grillés.''
