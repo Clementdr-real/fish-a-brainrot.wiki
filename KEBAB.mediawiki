@@ -1,6 +1,8 @@
 
 ''' LE KEBAB '''
 
+
+
 *Définition
 
 Le kebab est un ensemble de plats originaires du Moyen-Orient, notamment de '''Turquie''', à base de viande cuite de différentes manières. Le mot kebab vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
@@ -37,12 +39,23 @@ Ingrédients principaux
 
 Les ingrédients varient selon les recettes, mais on retrouve souvent :
 
-Viande : poulet, veau, bœuf ou agneau, selon les établissements.
+{|class="wikitable" 
+|+Viande
+!poulet!! veau!! bœuf !!agneau
+|-
 
-'''Pain : pain rond, pita ou galette.'''
+{|class="wikitable" 
+|+Pain
+!pain rond!! pita!! galette 
+|-
 
-'''Crudités : salade, tomates et oignons.'''
+{|class="wikitable" 
+|+Crudités
+!salade!! tomates!! oignons 
 
-Sauces : sauce blanche, harissa, sauce algérienne ou autres sauces.
+{|class="wikitable" 
+|+Sauces
+!sauce blanche!! harissa!! sauce algérienne !!autre
 
-Accompagnements : frites, riz ou légumes grillés.
+
+''Accompagnements : frites, riz ou légumes grillés.''
