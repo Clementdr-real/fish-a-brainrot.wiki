@@ -4,7 +4,7 @@
 
 ## Définition
 
-Le [kebab](https://fr.wikipedia.org/wiki/Kebab) est un ensemble de plats originaires du Moyen-Orient, notamment de [Turquie](https://fr.wikipedia.org/wiki/Turquie), à base de viande cuite de différentes manières. Le mot *kebab* vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
+Le [kebab](https://fr.wikipedia.org/wiki/Kebab) est un ensemble de plats originaires de[Turquie](https://fr.wikipedia.org/wiki/Turquie), à base de viande cuite de différentes manières. Le mot *kebab* vient du terme utilisé dans plusieurs langues de la région pour désigner la viande grillée ou rôtie.
 
 En **France**, le terme « *kebab* » désigne souvent un sandwich garni de viande cuite à la broche, de crudités et de sauce, servi dans du pain ou une galette.
 
